@@ -56,7 +56,7 @@ class AwsinfraDeployStack(Stack):
         source_output = codepipeline.Artifact()
         source_action = codepipeline_actions.GitHubSourceAction(
             action_name='GitHub_Source',
-            owner='mohanprasadn7',  # Replace with your GitHub username
+            owner='mohanprasadn7mlops',  # Replace with your GitHub username
             repo='aws-cdk',  # Replace with your repository name
             branch='main',
             oauth_token=SecretValue.secrets_manager('github-token'),
