@@ -58,7 +58,7 @@ class AwsinfraDeployStack(Stack):
             action_name='GitHub_Source',
             owner='mohanprasadn7mlops',  # Replace with your GitHub username
             repo='aws-cdk',  # Replace with your repository name
-            branch='main',
+            branch='master',
             oauth_token=SecretValue.secrets_manager('github-token'),
             output=source_output
         )
